@@ -1,16 +1,24 @@
-# Royal Carrybee - WooCommerce Shipping Integration
+<div align="center">
 
-![Royal Carrybee Banner](assets/images/banner-772x250.jpg)
+<img src="assets/images/banner-772x250.jpg" alt="Royal Carrybee Banner" width="772" />
 
-![Pricing](https://img.shields.io/badge/Price-100%25%20Free%20%26%20Open%20Source-brightgreen.svg)
-![License](https://img.shields.io/badge/License-GPL--2.0-green.svg)
-![WordPress](https://img.shields.io/badge/WordPress-5.6+-blue.svg)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-5.0+-purple.svg)
-![PHP](https://img.shields.io/badge/PHP-7.4+-777BB4.svg)
-![Release](https://img.shields.io/badge/Release-v26.12.01-orange.svg)
+# Royal Carrybee — WooCommerce Shipping Integration
 
-> ### 🎁 100% Free & Open Source Forever
-> **Royal Carrybee is completely FREE!** There are **no subscriptions, no hidden fees, no credit cards required, and no locked pro features**. All features—including 1-Click bulk order booking, intelligent address auto-fill, real-time webhook parcel tracking, and multi-store management—are 100% accessible to every WooCommerce store owner in Bangladesh under the **GNU General Public License v2.0 (GPL-2.0)**.
+**100% Free & Open-Source Carrybee Courier Automation for WooCommerce in Bangladesh**
+
+[![Pricing](https://img.shields.io/badge/Price-100%25%20Free%20%26%20Open%20Source-16a34a?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/License-GPL--2.0-15803d?style=flat-square)](LICENSE)
+[![WordPress](https://img.shields.io/badge/WordPress-5.6+-21759b?style=flat-square)](#requirements)
+[![WooCommerce](https://img.shields.io/badge/WooCommerce-5.0+-7f54b3?style=flat-square)](#requirements)
+[![PHP](https://img.shields.io/badge/PHP-7.4+-777bb4?style=flat-square)](#requirements)
+[![Release](https://img.shields.io/badge/Release-v26.12.01.1-d97706?style=flat-square)](https://github.com/Royal-Technologies/royal-carrybee/releases/latest)
+
+[Features](#-features) • [Installation](#-installation) • [Auto-Updates](#-automatic-updates) • [Configuration](#%EF%B8%8F-configuration) • [Developer & Support](#-developer--support)
+
+</div>
+
+> [!NOTE]
+> **100% Free & Open Source Forever** — There are **no subscriptions, no hidden fees, no credit cards required, and no locked pro features**. All capabilities—including 1-click parcel booking, bulk actions, intelligent address auto-fill, real-time webhook tracking, and GitHub auto-updates—are completely free under **GPL-2.0**.
 
 A professional, high-performance WooCommerce shipping integration plugin for [Carrybee](https://carrybee.com) courier service in Bangladesh.
 
@@ -199,11 +207,20 @@ Contributions are welcome!
 
 ## 👨‍💻 Developer & Support
 
-**Royal Technologies**
-- Website: [royaltechbd.com](https://royaltechbd.com)
-- GitHub: [Royal-Technologies](https://github.com/Royal-Technologies)
-- Email: info@royaltechbd.com
-- Phone: +880 1552-333272
+| | Contact Information |
+|---|---|
+| 🏢 **Developer** | **Royal Technologies** |
+| 📍 **Address** | D - 408, Housing Estate, Kushtia -7000 |
+| 📧 **Email** | [info@royaltechbd.com](mailto:info@royaltechbd.com) |
+| 🌐 **Website** | [https://www.royaltechbd.com](https://www.royaltechbd.com) |
+| 📱 **Phone** | [01552333272](tel:01552333272) |
+| 💻 **GitHub** | [Royal-Technologies/royal-carrybee](https://github.com/Royal-Technologies/royal-carrybee) |
 
 ---
-Made with ❤️ by [Royal Technologies](https://royaltechbd.com)
+
+<div align="center">
+
+Made with ❤️ by [**Royal Technologies**](https://www.royaltechbd.com)<br>
+D - 408, Housing Estate, Kushtia -7000 • [info@royaltechbd.com](mailto:info@royaltechbd.com) • [01552333272](tel:01552333272)
+
+</div>

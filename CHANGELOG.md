@@ -5,6 +5,11 @@ All notable changes to Royal Carrybee will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [26.12.01.1] - 2026-12-01
+
+### Improved
+- **About Page & GitHub README Design**: Redesigned the admin About tab (`includes/class-carrybee-settings.php`, `assets/css/admin.css`) with a modern hero header, feature cards, and contact grid, and polished `README.md` with updated Royal Technologies details (`D - 408, Housing Estate, Kushtia -7000`, `info@royaltechbd.com`, `https://www.royaltechbd.com`, `01552333272`).
+
 ## [26.12.01] - 2026-12-01
 
 ### Improved

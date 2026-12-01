@@ -6,7 +6,7 @@ Tested up to: 6.7
 Requires PHP: 7.4
 WC requires at least: 5.0
 WC tested up to: 9.0
-Stable tag: 26.12.01
+Stable tag: 26.12.01.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -77,6 +77,10 @@ Royal Carrybee checks GitHub for new releases. Whenever an update is available, 
 
 == Changelog ==
 
+= 26.12.01.1 =
+* Improvement: Redesigned plugin About tab (`includes/class-carrybee-settings.php`, `assets/css/admin.css`) with modern hero layout, quick action buttons, highlight stats, and updated Royal Technologies contact cards.
+* Improvement: Polished GitHub `README.md` with centered header layout, navigation bar, and structured Developer & Support contact table (`Royal Technologies`, `D - 408, Housing Estate, Kushtia -7000`, `info@royaltechbd.com`, `https://www.royaltechbd.com`, `01552333272`).
+
 = 26.12.01 =
 * Improvement: Added Update URI header pointing to GitHub to prevent WordPress.org slug conflicts.
 * Improvement: Hardened GitHub auto-updater with SSL verification, 1-hour transient caching, GitHub Releases fallback detection, and extracted folder normalization (`upgrader_source_selection`).
@@ -99,6 +103,9 @@ Royal Carrybee checks GitHub for new releases. Whenever an update is available, 
 * Initial release
 
 == Upgrade Notice ==
+
+= 26.12.01.1 =
+Redesigned plugin About tab and GitHub README with updated Royal Technologies contact details.
 
 = 26.12.01 =
 Hardened GitHub auto-updater with Update URI isolation, GitHub Releases fallback, folder normalization, and manual Check for Updates support.
