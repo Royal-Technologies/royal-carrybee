@@ -1,4 +1,4 @@
-# Dependencies
+﻿# Dependencies
 /node_modules/
 /vendor/
 
@@ -46,3 +46,8 @@ yarn.lock
 
 # Documentation build
 /docs/_build/
+# AI Agent Rules & Local Instructions
+AGENTS.md
+GEMINI.md
+INSTRUCTIONS.md
+.agents/

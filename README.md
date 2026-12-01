@@ -7,7 +7,7 @@
 ![WordPress](https://img.shields.io/badge/WordPress-5.6+-blue.svg)
 ![WooCommerce](https://img.shields.io/badge/WooCommerce-5.0+-purple.svg)
 ![PHP](https://img.shields.io/badge/PHP-7.4+-777BB4.svg)
-![Release](https://img.shields.io/badge/Release-v26.07.11-orange.svg)
+![Release](https://img.shields.io/badge/Release-v26.12.01-orange.svg)
 
 > ### 🎁 100% Free & Open Source Forever
 > **Royal Carrybee is completely FREE!** There are **no subscriptions, no hidden fees, no credit cards required, and no locked pro features**. All features—including 1-Click bulk order booking, intelligent address auto-fill, real-time webhook parcel tracking, and multi-store management—are 100% accessible to every WooCommerce store owner in Bangladesh under the **GNU General Public License v2.0 (GPL-2.0)**.

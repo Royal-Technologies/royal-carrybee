@@ -24,7 +24,11 @@ jobs:
       - name: Extract Plugin Version
         id: get_version
         run: |
-          VERSION=$(grep -i "Version:" royal-carrybee.php | head -1 | awk -F': ' '{print $2}' | tr -d '\r\n ')
+          VERSION=$(sed -n 's/^[[:space:]]*\*[[:space:]]*Version:[[:space:]]*\([^[:space:]]*\).*/\1/Ip' royal-carrybee.php | head -1 | tr -d '\r\n')
+          if [ -z "$VERSION" ]; then
+            echo "Error: Could not detect plugin version from royal-carrybee.php"
+            exit 1
+          fi
           echo "Detected version: $VERSION"
           echo "version=$VERSION" >> $GITHUB_OUTPUT
           
@@ -38,12 +42,19 @@ jobs:
         run: |
           mkdir -p build_dir/royal-carrybee
           
-          # Copy all plugin files except git/ci and internal build directories
+          # Copy all plugin files except git/ci and internal development files
           rsync -av --exclude='.git*' \
                     --exclude='.github*' \
                     --exclude='build_dir' \
                     --exclude='dist' \
                     --exclude='package' \
+                    --exclude='scratch' \
+                    --exclude='scripts' \
+                    --exclude='prompt.txt' \
+                    --exclude='AGENTS.md' \
+                    --exclude='GEMINI.md' \
+                    --exclude='INSTRUCTIONS.md' \
+                    --exclude='.agents' \
                     --exclude='*.zip' \
                     --exclude='*.bat' \
                     ./ build_dir/royal-carrybee/

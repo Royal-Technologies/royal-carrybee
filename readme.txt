@@ -6,7 +6,7 @@ Tested up to: 6.7
 Requires PHP: 7.4
 WC requires at least: 5.0
 WC tested up to: 9.0
-Stable tag: 26.07.11
+Stable tag: 26.12.01
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -77,6 +77,12 @@ Royal Carrybee checks GitHub for new releases. Whenever an update is available, 
 
 == Changelog ==
 
+= 26.12.01 =
+* Improvement: Added Update URI header pointing to GitHub to prevent WordPress.org slug conflicts.
+* Improvement: Hardened GitHub auto-updater with SSL verification, 1-hour transient caching, GitHub Releases fallback detection, and extracted folder normalization (`upgrader_source_selection`).
+* Feature: Added manual "Check for Updates" action link and status notice on the WordPress Plugins screen.
+* Fix: Added `plugin_information` action guard and `get_plugin_data()` loader safeguard in `plugins_api` handler.
+
 = 26.07.11 =
 * Improved: Smart auto-matching uses WooCommerce State for Carrybee City, and WooCommerce City for Carrybee Zone to avoid spelling mistakes.
 * Added: Address details lookup API fallback for cases when city/zone is completely missing.
@@ -93,6 +99,9 @@ Royal Carrybee checks GitHub for new releases. Whenever an update is available, 
 * Initial release
 
 == Upgrade Notice ==
+
+= 26.12.01 =
+Hardened GitHub auto-updater with Update URI isolation, GitHub Releases fallback, folder normalization, and manual Check for Updates support.
 
 = 26.07.11 =
 Added GitHub auto-updater, official assets, improved smart address matching, and address lookup fallback.
