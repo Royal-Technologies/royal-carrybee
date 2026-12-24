@@ -6,7 +6,7 @@ Tested up to: 6.7
 Requires PHP: 7.4
 WC requires at least: 5.0
 WC tested up to: 9.0
-Stable tag: 26.12.01.1
+Stable tag: 26.12.24
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -76,6 +76,9 @@ Royal Carrybee checks GitHub for new releases. Whenever an update is available, 
 4. 1-Click Sent to Carrybee quick action button
 
 == Changelog ==
+
+= 26.12.24 =
+* Improvement: Updated About page to use the centralized Royal Hub Showcase client with 24h caching, offline fallback, live stats (26+ plugins, 13+ Laravel suites), promo banner support, and updated brand hero layout.
 
 = 26.12.01.1 =
 * Improvement: Redesigned plugin About tab (`includes/class-carrybee-settings.php`, `assets/css/admin.css`) with modern hero layout, quick action buttons, highlight stats, and updated Royal Technologies contact cards.

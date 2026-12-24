@@ -468,149 +468,16 @@ class RCB_Settings {
      * Render about tab
      */
     private function render_about_tab() {
-        $icon_url         = RCB_PLUGIN_URL . 'assets/images/icon-128x128.png';
-        $github_repo_url  = 'https://github.com/Royal-Technologies/royal-carrybee';
-        $check_update_url = wp_nonce_url( admin_url( 'plugins.php?rcb_check_update=1' ), 'rcb_check_update' );
-        ?>
-        <div class="rcb-about-container">
-
-            <!-- Hero Header -->
-            <div class="rcb-about-hero">
-                <div class="rcb-about-hero-brand">
-                    <div class="rcb-about-logo">
-                        <img src="<?php echo esc_url( $icon_url ); ?>" alt="<?php esc_attr_e( 'Royal Carrybee', 'royal-carrybee' ); ?>" />
-                    </div>
-                    <div>
-                        <h2 class="rcb-about-title"><?php esc_html_e( 'Royal Carrybee', 'royal-carrybee' ); ?></h2>
-                        <p class="rcb-about-subtitle"><?php esc_html_e( 'WooCommerce shipping & courier automation for Carrybee Bangladesh.', 'royal-carrybee' ); ?></p>
-                        <div class="rcb-about-badges">
-                            <span class="rcb-badge rcb-badge-version">v<?php echo esc_html( RCB_VERSION ); ?></span>
-                            <span class="rcb-badge rcb-badge-free"><?php esc_html_e( '100% Free & Open Source', 'royal-carrybee' ); ?></span>
-                            <span class="rcb-badge rcb-badge-github"><?php esc_html_e( 'GitHub Auto-Updates', 'royal-carrybee' ); ?></span>
-                        </div>
-                    </div>
-                </div>
-                <div class="rcb-about-hero-actions">
-                    <a href="<?php echo esc_url( $github_repo_url ); ?>" target="_blank" rel="noopener noreferrer" class="button button-secondary rcb-btn-pill">
-                        <span class="dashicons dashicons-external"></span> <?php esc_html_e( 'GitHub Repository', 'royal-carrybee' ); ?>
-                    </a>
-                    <?php if ( current_user_can( 'update_plugins' ) ) : ?>
-                        <a href="<?php echo esc_url( $check_update_url ); ?>" class="button button-primary rcb-btn-pill rcb-btn-amber">
-                            <span class="dashicons dashicons-update"></span> <?php esc_html_e( 'Check for Updates', 'royal-carrybee' ); ?>
-                        </a>
-                    <?php endif; ?>
-                </div>
-            </div>
-
-            <!-- Description & Highlights -->
-            <div class="rcb-about-section rcb-about-overview">
-                <h3><span class="dashicons dashicons-info"></span> <?php esc_html_e( 'About This Plugin', 'royal-carrybee' ); ?></h3>
-                <p><?php esc_html_e( 'Royal Carrybee is a free and open-source WooCommerce shipping integration plugin for Carrybee courier service in Bangladesh. It connects your store with Carrybee\'s delivery network, enabling 1-click parcel dispatch, smart address matching, real-time tracking, and webhook status updates.', 'royal-carrybee' ); ?></p>
-                <div class="rcb-about-stats">
-                    <div class="rcb-stat-chip">
-                        <strong><?php esc_html_e( '64 Districts', 'royal-carrybee' ); ?></strong>
-                        <span><?php esc_html_e( 'Nationwide Coverage', 'royal-carrybee' ); ?></span>
-                    </div>
-                    <div class="rcb-stat-chip">
-                        <strong><?php esc_html_e( 'HPOS Ready', 'royal-carrybee' ); ?></strong>
-                        <span><?php esc_html_e( 'Modern & Legacy Orders', 'royal-carrybee' ); ?></span>
-                    </div>
-                    <div class="rcb-stat-chip">
-                        <strong><?php esc_html_e( 'Real-Time', 'royal-carrybee' ); ?></strong>
-                        <span><?php esc_html_e( 'Webhook Order Sync', 'royal-carrybee' ); ?></span>
-                    </div>
-                    <div class="rcb-stat-chip">
-                        <strong><?php esc_html_e( 'GitHub Sync', 'royal-carrybee' ); ?></strong>
-                        <span><?php esc_html_e( 'One-Click Updates', 'royal-carrybee' ); ?></span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Features Grid -->
-            <div class="rcb-about-section">
-                <h3><span class="dashicons dashicons-star-filled"></span> <?php esc_html_e( 'Key Features', 'royal-carrybee' ); ?></h3>
-                <div class="rcb-feature-grid">
-                    <div class="rcb-feature-item">
-                        <span class="rcb-feature-icon"><span class="dashicons dashicons-controls-play"></span></span>
-                        <span><?php esc_html_e( '1-Click Sent to Carrybee Dispatch', 'royal-carrybee' ); ?></span>
-                    </div>
-                    <div class="rcb-feature-item">
-                        <span class="rcb-feature-icon"><span class="dashicons dashicons-location"></span></span>
-                        <span><?php esc_html_e( 'Smart City/Zone/Area Auto-Fill', 'royal-carrybee' ); ?></span>
-                    </div>
-                    <div class="rcb-feature-item">
-                        <span class="rcb-feature-icon"><span class="dashicons dashicons-car"></span></span>
-                        <span><?php esc_html_e( 'WooCommerce Shipping Method', 'royal-carrybee' ); ?></span>
-                    </div>
-                    <div class="rcb-feature-item">
-                        <span class="rcb-feature-icon"><span class="dashicons dashicons-list-view"></span></span>
-                        <span><?php esc_html_e( 'Bulk Parcel Create & Sync', 'royal-carrybee' ); ?></span>
-                    </div>
-                    <div class="rcb-feature-item">
-                        <span class="rcb-feature-icon"><span class="dashicons dashicons-admin-links"></span></span>
-                        <span><?php esc_html_e( 'Real-Time Webhook Tracking', 'royal-carrybee' ); ?></span>
-                    </div>
-                    <div class="rcb-feature-item">
-                        <span class="rcb-feature-icon"><span class="dashicons dashicons-store"></span></span>
-                        <span><?php esc_html_e( 'Multiple Pickup Store Support', 'royal-carrybee' ); ?></span>
-                    </div>
-                    <div class="rcb-feature-item">
-                        <span class="rcb-feature-icon"><span class="dashicons dashicons-money-alt"></span></span>
-                        <span><?php esc_html_e( 'Cash on Delivery (COD) Ready', 'royal-carrybee' ); ?></span>
-                    </div>
-                    <div class="rcb-feature-item">
-                        <span class="rcb-feature-icon"><span class="dashicons dashicons-update"></span></span>
-                        <span><?php esc_html_e( 'Automatic GitHub Updates', 'royal-carrybee' ); ?></span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Developer Card -->
-            <div class="rcb-developer-card">
-                <div class="rcb-developer-badge"><?php esc_html_e( 'Developed & Maintained By', 'royal-carrybee' ); ?></div>
-                <p class="company-name">Royal Technologies</p>
-                <p class="company-desc"><?php esc_html_e( 'D - 408, Housing Estate, Kushtia -7000', 'royal-carrybee' ); ?></p>
-            </div>
-
-            <!-- Contact Grid -->
-            <div class="rcb-contact-grid">
-                <div class="rcb-contact-card website">
-                    <div class="rcb-contact-icon"><span class="dashicons dashicons-admin-site-alt3"></span></div>
-                    <div class="rcb-contact-meta">
-                        <h4><?php esc_html_e( 'Website', 'royal-carrybee' ); ?></h4>
-                        <a href="https://www.royaltechbd.com" target="_blank" rel="noopener noreferrer">https://www.royaltechbd.com</a>
-                    </div>
-                </div>
-                <div class="rcb-contact-card email">
-                    <div class="rcb-contact-icon"><span class="dashicons dashicons-email-alt"></span></div>
-                    <div class="rcb-contact-meta">
-                        <h4><?php esc_html_e( 'Email', 'royal-carrybee' ); ?></h4>
-                        <a href="mailto:info@royaltechbd.com">info@royaltechbd.com</a>
-                    </div>
-                </div>
-                <div class="rcb-contact-card phone">
-                    <div class="rcb-contact-icon"><span class="dashicons dashicons-phone"></span></div>
-                    <div class="rcb-contact-meta">
-                        <h4><?php esc_html_e( 'Phone', 'royal-carrybee' ); ?></h4>
-                        <a href="tel:01552333272">01552333272</a>
-                    </div>
-                </div>
-                <div class="rcb-contact-card address">
-                    <div class="rcb-contact-icon"><span class="dashicons dashicons-location"></span></div>
-                    <div class="rcb-contact-meta">
-                        <h4><?php esc_html_e( 'Address', 'royal-carrybee' ); ?></h4>
-                        <p>D - 408, Housing Estate, Kushtia -7000</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Footer -->
-            <div class="rcb-footer-text">
-                <?php echo esc_html( sprintf( __( 'Royal Carrybee v%1$s | © %2$s Royal Technologies', 'royal-carrybee' ), RCB_VERSION, gmdate( 'Y' ) ) ); ?>
-            </div>
-
-        </div>
-        <?php
+        require_once dirname( __DIR__ ) . '/includes/royal-hub/class-royal-hub-client.php';
+        require_once dirname( __DIR__ ) . '/includes/royal-hub/class-royal-hub-about.php';
+        Royal_Hub_About::render( array(
+            'slug'       => 'royal-carrybee',
+            'name'       => 'Royal Carrybee',
+            'version'    => defined( 'RCB_VERSION' ) ? RCB_VERSION : '1.0',
+            'logo_url'   => ( defined( 'RCB_PLUGIN_URL' ) ? RCB_PLUGIN_URL : '' ) . 'includes/royal-hub/royal-logo.png',
+            'plugin_url' => 'https://www.royaltechbd.com/plugins/',
+            'license'    => 'free',
+        ) );
     }
 
     /**
